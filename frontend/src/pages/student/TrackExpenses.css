@@ -1,0 +1,354 @@
+/* ROOT */
+.fx-root {
+  padding: 26px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* TITLE */
+.fx-main-title {
+  font-size: 28px;
+  font-weight: 800;
+  margin: -10px 0 20px;
+  color: #063970;
+}
+
+/* TIMELINE */
+/* TIMELINE */
+.fx-chart-container {
+  width: 100%;                /* 🔥 FULL WIDTH */
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;   /* 🔥 SPREAD EVENLY */
+  gap: 10px;
+  height: 180px;              /* taller bars */
+  padding: 0 10px;
+  margin-bottom: 30px;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.fx-chart-bar {
+  flex: 1;                    /* 🔥 each bar expands equally */
+  max-width: 90px;            /* optional: limit too-wide bars */
+  border-radius: 10px 10px 0 0;
+  transition: 0.25s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.fx-chart-bar:hover {
+  transform: translateY(-10px);
+  opacity: 0.9;
+}
+
+.fx-tooltip {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  background: #0f172a;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  transform: translateX(-50%);
+}
+
+/* SUMMARY GRID */
+.fx-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.fx-sum-card {
+  background: white;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.fx-sum-card:hover {
+  transform: translateY(-6px);
+}
+
+.fx-sum-card h4 {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.fx-sum-value {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.green { color: #059669; }
+.amber { color: #b45309; }
+
+.fx-progress-mini {
+  width: 100%;
+  background: #e6eeff;
+  height: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.fx-progress-mini div {
+  height: 100%;
+  background: linear-gradient(90deg, #00a2ff, #005aff);
+}
+
+/* DONOR CARD */
+.fx-donor-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: 0.35s ease;
+  margin-bottom: 28px;
+}
+
+.fx-donor-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.fx-donor-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fx-user-icon {
+  background: #e7f1ff;
+  padding: 8px;
+  font-size: 22px;
+  border-radius: 50%;
+  color: #005aff;
+}
+
+.fx-scheme {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.fx-summary-text {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* MAIN PROGRESS */
+.fx-progress-wrapper {
+  background: #e6eeff;
+  height: 14px;
+  border-radius: 20px;
+  margin: 14px 0;
+  overflow: hidden;
+}
+
+.fx-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #00a2ff, #005aff);
+  transition: width 0.8s ease;
+}
+
+/* INSTALLMENTS */
+.fx-break-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.fx-break-item {
+  background: #f8fafc;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.fx-break-item:hover {
+  background: #eef6ff;
+  transform: translateX(8px);
+}
+
+.fx-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.paid { background: #059669; }
+.pending { background: #ef4444; }
+
+/* RECENT TRANSACTIONS */
+.fx-extra-card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.fx-transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.info-click {
+  cursor: pointer;
+}
+
+.t-success { color: #059669; font-weight: 700; }
+.t-info { color: #2563eb; }
+
+/* POPUP FIX */
+.fx-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fx-popup-card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 6px 26px rgba(0,0,0,0.2);
+}
+
+.fx-popup-card button {
+  margin-top: 14px;
+  padding: 8px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* --------------------------------------------------
+      📱 MOBILE RESPONSIVE DESIGN (DO NOT EDIT DESKTOP)
+-------------------------------------------------- */
+@media (max-width: 600px) {
+
+  /* Root padding reduced */
+  .fx-root {
+    padding: 16px;
+  }
+
+  /* Titles */
+  .fx-main-title {
+    font-size: 22px !important;
+    margin: -20px 0 20px !important;
+  }
+
+  /* Timeline */
+  .fx-chart-container {
+    height: 120px !important;
+    gap: 6px !important;
+  }
+
+  .fx-chart-bar {
+    max-width: 40px !important;  /* smaller bars */
+    border-radius: 6px 6px 0 0 !important;
+  }
+
+  .fx-tooltip {
+    font-size: 10px !important;
+    padding: 4px 8px !important;
+  }
+
+  /* Summary Grid → 2 columns */
+  .fx-summary-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .fx-sum-card {
+    padding: 14px !important;
+    border-radius: 12px !important;
+  }
+
+  .fx-sum-card h4 {
+    font-size: 12px !important;
+  }
+
+  .fx-sum-value {
+    font-size: 18px !important;
+  }
+
+  /* Donor Card */
+  .fx-donor-card {
+    padding: 20px !important;
+    border-radius: 16px !important;
+  }
+
+  .fx-donor-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .fx-user-icon {
+    font-size: 18px !important;
+    padding: 6px !important;
+  }
+
+  .fx-summary-text {
+    font-size: 14px !important;
+  }
+
+  /* Installment Breakdown */
+  .fx-break-title {
+    font-size: 16px !important;
+  }
+
+  .fx-break-item {
+    padding: 12px !important;
+    border-radius: 12px !important;
+  }
+
+  .fx-dot {
+    width: 14px !important;
+    height: 14px !important;
+  }
+
+  /* Recent Transactions */
+  .fx-extra-card {
+    padding: 14px !important;
+    border-radius: 12px !important;
+  }
+
+  .fx-transaction {
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start !important;
+  }
+
+  .t-info, .t-success {
+    font-size: 13px !important;
+  }
+
+  /* Popup */
+  .fx-popup-card {
+    width: 80% !important;
+    padding: 18px !important;
+  }
+
+  .fx-popup-card button {
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+  }
+}

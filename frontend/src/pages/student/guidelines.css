@@ -1,0 +1,501 @@
+/* ROOT THEME */
+:root {
+  --primary: #0a66ff;
+  --primary-light: #e8f0ff;
+  --text-dark: #0b1a2e;
+  --text-light: #5a6a85;
+  --bg-light: #f5f8fd;
+  --white: #ffffff;
+  --radius: 16px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+/* HIDE SCROLLBAR */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.guidelines-root {
+  padding: 26px 32px;
+  background: transparent!important;   /* pure white */
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+
+/* ---------- PAGE TITLE ---------- */
+.page-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.page-sub {
+  color: var(--text-light);
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+/* ---------- CATEGORY TABS ---------- */
+.category-tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.category-btn {
+  padding: 10px 22px;
+  font-size: 15px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  background: var(--white);
+  color: var(--text-dark);
+  box-shadow: var(--shadow-soft);
+  transition: 0.25s ease;
+  font-weight: 600;
+}
+
+.category-btn:hover {
+  background: var(--primary-light);
+  transform: translateY(-3px);
+}
+
+.category-btn.active {
+  background: var(--primary);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(10, 102, 255, 0.35);
+}
+
+/* ---------- DOCUMENT GRID ---------- */
+.document-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  margin-bottom: 45px;
+}
+
+.doc-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: 0.28s ease;
+  border: 1px solid #eef1f6;
+}
+
+.doc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.doc-icon {
+  font-size: 32px;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.doc-info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.doc-info p {
+  margin: 4px 0 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.pdf-badge {
+  margin-left: auto;
+  background: #ff4747;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: white;
+  font-size: 13px;
+  box-shadow: 0 4px 10px rgba(255, 71, 71, 0.3);
+}
+
+/* ---------- FAQ SECTION ---------- */
+.section-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 18px;
+}
+
+.faq-list {
+  background: var(--white);
+  padding: 26px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 42px;
+}
+
+.faq-item {
+  border-bottom: 1px solid #eef1f6;
+  padding: 14px 0;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  text-align: left;
+  padding: 6px 0;
+}
+
+.faq-question:hover .faq-text {
+  text-decoration: underline;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  padding-left: 4px;
+  color: var(--text-light);
+  line-height: 1.55;
+  font-size: 15px;
+}
+
+/* ---------- IMPORTANT NOTES ---------- */
+.notes-box {
+  background: var(--white);
+  padding: 26px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 50px;
+}
+
+.notes-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.notes-header h3 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.notes-icon {
+  font-size: 24px;
+  color: var(--primary);
+}
+
+.notes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notes-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 15px;
+  color: var(--text-dark);
+}
+
+.notes-list li svg {
+  font-size: 18px;
+  color: #ff6b00;
+}
+
+/* ---------- MODAL ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+.modal-card {
+  width: 520px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: var(--white);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+  animation: popup 0.25s ease;
+}
+
+@keyframes popup {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-card h2 {
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.modal-card h4 {
+  font-size: 17px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.modal-card ul {
+  padding-left: 16px;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.modal-card ul li {
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-info-box {
+  background: var(--primary-light);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.open-pdf-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.open-pdf-btn:hover {
+  background: #0057d6;
+}
+
+.close-btn {
+  background: #e4e7ee;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.close-btn:hover {
+  background: #d5d8de;
+}
+
+/* Hide scrollbar inside guidelines page */
+.guidelines-root {
+  overflow-y: scroll;
+  scrollbar-width: none !important; 
+}
+
+.guidelines-root::-webkit-scrollbar {
+  display: none !important;
+}
+
+/* ------------------------------------------------------ */
+/* ⭐ MOBILE RESPONSIVE FIXES (ONLY APPLY BELOW 768px)    */
+/* ------------------------------------------------------ */
+@media (max-width: 768px) {
+
+  /* ROOT FIX */
+  .guidelines-root {
+    padding: 18px 20px;
+  }
+
+  /* TITLES */
+  .page-title {
+    font-size: 26px;
+  }
+
+  .page-sub {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  /* CATEGORY TABS — make scrollable */
+  .category-tabs {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 6px;
+    gap: 10px;
+  }
+
+  .category-btn {
+    font-size: 13px;
+    padding: 8px 16px;
+  }
+
+  /* DOCUMENT GRID — single column on mobile */
+  .document-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+
+  .doc-card {
+    padding: 14px 16px;
+    border-radius: 14px;
+  }
+
+  .doc-icon {
+    font-size: 26px;
+    padding: 8px;
+  }
+
+  .doc-info h3 {
+    font-size: 16px;
+  }
+
+  .doc-info p {
+    font-size: 13px;
+  }
+
+  .pdf-badge {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  /* FAQ */
+  .section-title {
+    font-size: 22px;
+  }
+
+  .faq-list {
+    padding: 20px;
+  }
+
+  .faq-question {
+    font-size: 15px;
+  }
+
+  .faq-answer {
+    font-size: 14px;
+    margin-left: 2px;
+  }
+
+  /* NOTES */
+  .notes-box {
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .notes-header h3 {
+    font-size: 18px;
+  }
+
+  .notes-list li {
+    font-size: 14px;
+  }
+
+  /* MODAL — full screen on mobile */
+  .modal-card {
+    width: 92%;
+    max-height: 90vh;
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .modal-card h2 {
+    font-size: 20px;
+  }
+
+  .modal-card h4 {
+    font-size: 15px;
+  }
+
+  .modal-info-box {
+    font-size: 13px;
+  }
+
+  .modal-buttons {
+    flex-direction: column;
+  }
+
+  .open-pdf-btn,
+  .close-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+.modal-card {
+  position: relative; /* ⭐ important */
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.open-pdf-btn,
+.close-bottom-btn {
+  width: auto;          /* not full width */
+}
+
+/* keep your existing red style for close-bottom-btn */
+.close-bottom-btn {
+  background: #ff4d4f;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease;
+  text-align: center;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(255, 0, 0, 0.25);
+}
+
+.close-bottom-btn:hover {
+  background: #d93638;
+  transform: scale(1.03);
+}

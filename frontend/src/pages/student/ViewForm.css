@@ -1,0 +1,519 @@
+/* =========================================================
+   BASE RESET (SAFE)
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #ffffff;
+}
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.msbte-container {
+  padding: 20px;
+  background: #ffffff;
+}
+
+.msbte-title {
+  font-size: 22px;
+  color: #003366;                    /* BLUE */
+  border-bottom: 2px solid #003366;  /* BLUE */
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   SECTION TITLES & BOX
+========================================================= */
+
+.msbte-section-title {
+  margin-top: 25px;
+  font-size: 18px;
+  color: #003366;
+}
+
+.msbte-box {
+  border: 1px solid #d9f2ec;
+  padding: 16px;
+  margin-top: 10px;
+  background: #fff;
+}
+
+/* =========================================================
+   ROW LAYOUT
+========================================================= */
+
+.msbte-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dotted #ddd;
+}
+
+.msbte-row span {
+  color: #0358ac;     /* BLUE */
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+.msbte-row strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =========================================================
+   ACTION BUTTONS (PRINT + VIEW DOCS)
+========================================================= */
+
+.msbte-actions {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.primary-btn {
+  background: #f04d3b; /* Print */
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.primary-btn:hover {
+  background: #d71111;
+}
+
+.secondary-btn {
+  background: #2d7ff0; /* View Uploaded Docs */
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+ display: inline-flex;
+  align-items: center;
+  gap: 8px;              /* SPACE BETWEEN ICON & TEXT */
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.secondary-btn:hover {
+  background: #185ec2;
+}
+
+/* =========================================================
+   DOCUMENT DROPDOWN
+========================================================= */
+
+.docs-box {
+  margin-top: 12px;
+  display: none;
+}
+
+.docs-box.active {
+  display: block;
+}
+
+/* =========================================================
+   DOCUMENT TABLE
+========================================================= */
+
+.msbte-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.msbte-table th,
+.msbte-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.msbte-table th {
+  background: #ebedef;
+  font-weight: 600;
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.view-doc-btn {
+  background: #1e73e8;
+  color: white;
+  padding: 4px 12px;              /* SMALL HEIGHT */
+  height: 34px;                   /* FIXED SHORT BUTTON */
+  border: none;
+  border-radius: 4px;             /* slight rounding */
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;                       /* space between icon + text */
+  cursor: pointer;
+  white-space: nowrap;            /* force same line */
+  transition: 0.2s ease;
+}
+
+.view-doc-btn:hover {
+  background: #185ec2;
+}
+
+.view-icon {
+  font-size: 12px;
+  margin-top: 1px;                /* perfect alignment */
+}
+
+.file-note {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* =========================================================
+   PRINT — BASIC FIXES
+========================================================= */
+
+@media print {
+
+  .msbte-row {
+    page-break-inside: avoid;
+  }
+
+}
+
+/* =========================================================
+   PRINT — PAGE SETUP
+========================================================= */
+
+@media print {
+
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html, body {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    overflow: visible !important;
+  }
+
+}
+
+/* =========================================================
+   PRINT — HIDE NON-PRINT UI
+========================================================= */
+
+@media print {
+
+  .msbte-actions,
+  .secondary-btn,
+  header,
+  footer,
+  nav,
+  .navbar,
+  .sidebar {
+    display: none !important;
+  }
+
+}
+
+/* =========================================================
+   PRINT — FORCE COLORS (CRITICAL)
+========================================================= */
+
+@media print {
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    font-size: 12px;
+  }
+
+}
+
+/* =========================================================
+   PRINT — MAHADBT STYLE
+========================================================= */
+
+@media print {
+
+  /* Section title */
+  .msbte-section-title {
+    background: #e9f3ff;
+    padding: 6px 10px;
+    margin-top: 18px;
+    border-left: 4px solid #007bff;
+    font-size: 14px;
+    color: #003366;
+    page-break-after: avoid;
+  }
+
+  /* Box */
+  .msbte-box {
+    border: 1px solid #cfd8e3;
+    padding: 10px;
+    margin-bottom: 10px;
+    page-break-inside: avoid;
+  }
+
+  /* Convert rows to grid */
+  .msbte-row {
+    display: grid !important;
+    grid-template-columns: 45% 55%;
+    border-bottom: 1px dashed #ddd;
+    padding: 4px 0;
+    font-size: 12px;
+  }
+
+  .msbte-row span {
+    color: #333 !important;
+    font-weight: 600;
+  }
+
+  .msbte-row strong {
+    font-weight: 500;
+    color: #000;
+  }
+
+}
+
+/* =========================================================
+   PRINT — TABLE IMPROVEMENTS
+========================================================= */
+
+@media print {
+
+  .msbte-table {
+    width: 100%;
+    page-break-inside: auto;
+  }
+
+  .msbte-table th {
+    background: #f1f5f9 !important;
+    color: #000;
+  }
+
+  .msbte-table th,
+  .msbte-table td {
+    border: 1px solid #cfd8e3;
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+}
+
+/* =========================================================
+   PRINT — ALWAYS SHOW DOCUMENTS
+========================================================= */
+
+@media print {
+
+  .docs-box {
+    display: block !important;
+  }
+
+}
+
+/* ================= POPUP OVERLAY ================= */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* ================= POPUP BOX ================= */
+.popup-box {
+  background: #ffffff;
+  width: 420px;
+  max-width: 90%;
+  border-radius: 10px;
+  padding: 26px 28px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+  animation: popupFadeIn 0.25s ease-out;
+}
+
+/* ================= POPUP TITLE ================= */
+.popup-box h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #0f172a;
+  text-align: center;
+}
+
+/* ================= POPUP TEXT ================= */
+.popup-box p {
+  margin: 0 0 22px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #475569;
+  text-align: center;
+}
+
+/* ================= ACTION BUTTON ROW ================= */
+.popup-actions {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* ================= BUTTONS ================= */
+.popup-actions button {
+  min-width: 110px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Cancel (Red – Govt style) */
+.btn-reset {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+.btn-reset:hover {
+  background: #dc2626;
+}
+
+/* Confirm / Save (Green – Success) */
+.btn-save {
+  background: #22c55e;
+  color: #ffffff;
+}
+
+.btn-save:hover {
+  background: #16a34a;
+}
+
+/* ================= SUCCESS POPUP SPECIAL ================= */
+.popup-box h3:has(+ p)::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  background: #1e73e8;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes popupFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ================= ACTION BUTTON ROW ================= */
+.action-btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 40px 0 20px;
+  padding: 20px 0;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* ================= BASE BUTTON ================= */
+.action-btn {
+  min-width: 180px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= PRINT PROFILE (SECONDARY) ================= */
+.btn-print {
+  background: #ffffff;
+  color: #1e40af;
+  border: 1px solid #c7d2fe;
+}
+
+.btn-print:hover {
+  background: #c1cbf2;
+  transform: translateY(-1px);
+
+}
+
+/* ================= CONFIRM & LOCK (PRIMARY) ================= */
+.btn-submit {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.btn-submit:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* ================= DISABLED / LOCKED STATE (future-proof) ================= */
+.action-btn:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.delete-doc-btn {
+  background: #ffeaea;
+  color: #d32f2f;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-doc-btn:hover {
+  background: #ffcccc;
+}

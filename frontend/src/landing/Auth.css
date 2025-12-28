@@ -1,0 +1,208 @@
+/* ================= PAGE BACKGROUND ================= */
+
+.auth-page {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #e9efff 0%,
+    #eef3ff 40%,
+    #f6f9ff 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ================= AUTH CARD ================= */
+
+.auth-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 42px 38px;
+  border-radius: 22px;
+  box-shadow: 0 30px 70px rgba(37, 99, 235, 0.18);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= TITLE ================= */
+
+.auth-title {
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #1e40af;
+  letter-spacing: 0.3px;
+}
+
+/* ================= ROLE TOGGLE ================= */
+
+.role-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.role-toggle button {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 2px solid #2563eb;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e3a8a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-toggle button:hover {
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.role-toggle button.active {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.45);
+  border-color: transparent;
+}
+
+/* ================= INPUTS ================= */
+
+.auth-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  border: 1px solid #dbe4ff;
+  background: #f1f5ff;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.auth-input::placeholder {
+  color: #94a3b8;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+/* ================= CAPTCHA SECTION ================= */
+
+.captcha-wrapper {
+  background: linear-gradient(
+    135deg,
+    #f8faff,
+    #eef3ff
+  );
+  border: 1px solid #dbe4ff;
+  border-radius: 16px;
+  padding: 16px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+}
+
+/* Captcha image row */
+.captcha-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.captcha-row img {
+  width: 220px;
+  height: 60px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #c7d2fe;
+}
+
+/* Refresh link */
+.captcha-refresh {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.captcha-refresh:hover {
+  text-decoration: underline;
+}
+
+/* Instruction text */
+.captcha-hint {
+  font-size: 13px;
+  color: #475569;
+  margin: 8px 0 10px;
+}
+
+/* ================= ERROR MESSAGE ================= */
+
+.auth-error {
+  font-size: 13px;
+  color: #dc2626;
+  margin: 6px 0 2px;
+}
+
+/* ================= LOGIN BUTTON ================= */
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1e40af
+  );
+  color: #ffffff;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.45);
+  transition: all 0.25s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 45px rgba(37, 99, 235, 0.55);
+}
+
+/* ================= FOOTER ================= */
+
+.auth-footer {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #475569;
+}
+
+.auth-footer a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}

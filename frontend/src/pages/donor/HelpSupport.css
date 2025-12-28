@@ -1,0 +1,287 @@
+/* frontend/src/Dpages/HelpSupportDonor.css */
+
+/* ================= WRAPPER ================= */
+.hd-wrapper.donor {
+  display: flex;
+  gap: 20px;
+  padding: 18px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  background: #f6f8fb;
+  min-height: 72vh;
+  box-sizing: border-box;
+}
+
+/* ================= SIDEBAR ================= */
+.hd-sidebar {
+  width: 300px;
+  background: #0a64bc;
+  color: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hd-sidebar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(180deg, #084f8f, #063a6b);
+}
+
+.hd-brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.hd-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.hd-brand h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.muted {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* ================= MAIN ================= */
+.hd-main {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ================= HEADER ================= */
+.hd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid #e1e7ef;
+  padding: 8px 10px;
+  border-radius: 10px;
+  width: 360px;
+}
+
+.search-wrap input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid #e1e7ef;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ================= GRID ================= */
+.hd-grid {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 20px;
+}
+
+@media (max-width: 1100px) {
+  .hd-grid {
+    grid-template-columns: 1fr;
+  }
+  .search-wrap {
+    width: 100%;
+  }
+}
+
+/* ================= FAQ ================= */
+.faqs-col h3 {
+  margin-bottom: 12px;
+}
+
+.faq-item {
+  border: 1px solid #d0d7de;
+  margin-bottom: 10px;
+}
+
+
+.faq-q {
+  width: 100%;
+  background: #f6f6f6;
+  border: none;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+
+.faq-a {
+  padding: 12px 14px;
+  border-top: 1px solid #e6edf5;
+  font-size: 14px;
+}
+
+/* ================= REQUEST FORM ================= */
+.request-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.request-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.request-form input,
+.request-form textarea {
+  border: 1px solid #d8dee6;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.request-form textarea {
+  min-height: 110px;
+}
+
+.attach-btn {
+  display: flex;        /* 🔑 change from inline-flex */
+  width: 100%;          /* 🔑 force full width */
+  justify-content: center;
+}
+
+
+/* Submit button spacing — STUDENT MATCH */
+.ticket-form .btn.primary {
+  margin-top: 6px;
+  margin-bottom: 20px;   /* ✅ ONLY THIS */
+  background: #0a64bc;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+
+/* ================= REQUESTS LIST (STUDENT STYLE) ================= */
+.tickets-list-card {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #d8dee6;
+}
+
+.requests-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.requests-card .muted {
+  font-size: 14px;
+  color: #9aa4b2;
+}
+
+/* Individual request */
+.request-item {
+  margin-top: 8px;
+}
+
+.req-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 8px 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.r-sub {
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.contact-short {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #d8dee6;
+  font-size: 14px;
+}
+
+.contact-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.contact-row a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ================= ERRORS ================= */
+.err {
+  color: #b00020;
+  font-size: 12px;
+}
+
+.success {
+  color: #0a7a3f;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 760px) {
+  .hd-sidebar {
+    display: none;
+  }
+  .hd-wrapper.donor {
+    padding: 12px;
+  }
+}

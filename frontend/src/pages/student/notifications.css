@@ -1,0 +1,119 @@
+/* ========= LAYER 1 : PAGE BACKGROUND ========= */
+.notif-page-bg {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #eaf0f6; /* VidyaSetu light shade (level ~4) */
+}
+
+/* ========= LAYER 2 : BIG PANEL ========= */
+.notif-panel {
+  max-width: 900px;
+  margin: auto;
+  background: #dfe7ef; /* slightly darker than bg */
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow:
+    inset 6px 6px 12px rgba(255,255,255,0.6),
+    inset -6px -6px 12px rgba(0,0,0,0.05),
+    0 20px 40px rgba(15, 23, 42, 0.15);
+}
+
+/* HEADER */
+.notif-header h2 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ========= TABS ========= */
+.notif-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.notif-tabs button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #edf2f7;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.notif-tabs button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.notif-tabs .green { color: #15803d; }
+.notif-tabs .red { color: #b91c1c; }
+.notif-tabs .blue { color: #1d4ed8; }
+
+/* ========= LAYER 3 : NOTIFICATION CARDS ========= */
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.notif-card {
+  display: flex;
+  gap: 16px;
+  padding: 18px;
+  background: #f8fafc;
+  border-radius: 18px;
+  box-shadow:
+    6px 6px 14px rgba(0,0,0,0.08),
+    -6px -6px 14px rgba(255,255,255,0.9);
+  transition: transform 0.2s ease;
+}
+
+.notif-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ICON */
+.notif-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+}
+
+/* ICON COLORS */
+.notif-icon.approved {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.notif-icon.upload {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.notif-icon.new {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+/* TEXT */
+.notif-content {
+  flex: 1;
+}
+
+.notif-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  color: #020617;
+}
+
+.notif-content p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #475569;
+}

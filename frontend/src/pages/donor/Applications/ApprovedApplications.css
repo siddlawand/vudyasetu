@@ -1,0 +1,189 @@
+.approved-page {
+  padding: 30px;
+  width: 100%;
+  background: #f5f9ff;
+  min-height: 100vh;
+}
+
+/* HEADING */
+.approved-page .title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #003d67;
+  margin-bottom: 4px;
+  margin-left: 20px;
+  display: inline-block;
+}
+
+.approved-title-underline {
+  width: 350px;
+  height: 3px;
+  background: #0163a8;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+/* SEARCH BAR — FILTER ROW */
+.filters {
+  display: flex;
+  gap: 14px;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 22px;
+  align-items: center;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #b9c7dd;
+  font-size: 14px;
+  outline: none;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #0066ff;
+  box-shadow: 0 0 5px rgba(0,102,255,0.4);
+}
+
+/* ========== CARD STYLING ========== */
+
+.card-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border: 1px solid #e3e9f4;
+  transition: 0.25s;
+}
+
+.card-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* STUDENT IMAGE */
+.profile-img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* INFO SECTION */
+.info {
+  flex: 1;
+  margin-left: 18px;
+}
+
+.info h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 20px;
+  color: #0b2447;
+}
+
+.info p {
+  margin: 3px 0;
+  font-size: 15px;
+}
+
+.muted {
+  opacity: 0.7;
+}
+
+/* ===== DONATE BUTTON ===== */
+.donate-btn {
+  background: linear-gradient(90deg, #0066ff, #003cff);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  transform: scale(1.05);
+  background: #0047d9;
+}
+
+/* ========== DONATE MODAL POPUP ========== */
+
+.donate-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  backdrop-filter: blur(3px);
+}
+
+.donate-modal {
+  background: #fff;
+  width: 400px;
+  max-width: 92%;
+  padding: 26px;
+  border-radius: 16px;
+  text-align: center;
+  animation: popup 0.25s ease;
+}
+
+@keyframes popup {
+  from { transform: scale(.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.donate-text {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* donate options */
+.donate-option {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #0066ff;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.donate-option:hover {
+  background: #004ddb;
+}
+
+.donate-cancel {
+  background: #666;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* REMOVE THE BLUE PAGE CONTAINER (SAME FIX AS PROFILE) */
+.approved-page {
+    background: transparent !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+}

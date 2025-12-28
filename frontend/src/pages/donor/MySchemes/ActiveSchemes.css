@@ -1,0 +1,132 @@
+/* Prevent global .scheme-title from Profile/CreateScheme overriding */
+.active-page .scheme-title,
+.active-page .scheme-form-page {
+  all: unset !important;
+}
+
+/* Title */
+.active-title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #003d67;
+  margin-bottom: 4px;
+  margin-left: 20px;
+  display: inline-block;
+}
+
+/* Underline */
+.active-underline {
+   width: 250px;
+  height: 3px;
+  background: #0163a8;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+/* Scheme list */
+.schemes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Each card */
+.scheme-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.scheme-icon {
+  width: 50px;
+  height: 50px;
+  background: #e6f0ff;
+  color: #0a4ea3;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.scheme-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.scheme-info p {
+  margin: 4px 0 8px;
+  color: #4a5b70;
+  font-size: 14px;
+}
+
+.scheme-stats {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.scheme-stats .students {
+  font-weight: 600;
+  color: #000;
+}
+
+.scheme-stats .amount {
+  font-weight: 700;
+  color: #16a34a;
+}
+
+/* Status badge */
+.active-badge {
+  margin-left: auto;
+  background: #d6ffe6;
+  color: #13863d;
+  padding: 6px 14px;
+  border-radius: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.active-badge:hover {
+  background: #c1ffd9;
+}
+
+/* Container for EDIT + CLOSE */
+.scheme-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto; /* keeps both buttons on right */
+}
+
+/* REMOVE auto-margin from buttons inside actions */
+.scheme-actions .active-badge {
+  margin-left: 0;
+}
+
+/* ===============================
+   FINAL FIX FOR EDIT + CLOSE
+   =============================== */
+
+/* Push BOTH buttons to right */
+.scheme-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+  align-items: center;
+}
+
+/* REMOVE auto margin from EDIT button */
+.no-auto {
+  margin-left: 0 !important;
+}
+
