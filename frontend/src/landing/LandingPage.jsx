@@ -196,7 +196,7 @@ export default function LandingPage() {
 
       {/* ABOUT */}
       {/* ================= ABOUT US ================= */}
-{activeSection === "about" && (
+  {activeSection === "about" && (
   <>
     {/* ABOUT HERO IMAGE */}
     <section className="about-hero fade-up">
@@ -315,89 +315,223 @@ export default function LandingPage() {
         </section>
       )}
 
-      {/* IMPACT */}
-      {activeSection === "impact" && (
-        <section className="impact-wrapper fade-up">
-          <h2>Our Impact</h2>
-          <p>2,500+ Students • ₹3.5Cr+ Support • 1,200+ Donors</p>
-        </section>
-      )}
+     {/* IMPACT */}
+{activeSection === "impact" && (
+  <section className="impact-wrapper fade-up">
 
-      {/* STUDENTS */}
+    {/* HEADER */}
+    <div className="impact-header">
+      <h2>Creating Measurable Impact</h2>
+      <p>
+        VidyaSetu connects students with verified scholarships, NGOs, CSR
+        initiatives, and individual donors — ensuring education reaches
+        those who need it the most.
+      </p>
+    </div>
+
+    {/* STATS */}
+    <div className="impact-stats">
+      <div className="impact-card">
+        <h3>2,500+</h3>
+        <span>Students Supported</span>
+        <p>Across school, college & higher education</p>
+      </div>
+
+      <div className="impact-card highlight">
+        <h3>₹3.5 Cr+</h3>
+        <span>Education Funding</span>
+        <p>Scholarships, fees, books & digital access</p>
+      </div>
+
+      <div className="impact-card">
+        <h3>1,200+</h3>
+        <span>Donors & NGOs</span>
+        <p>Individuals, trusts & CSR partners</p>
+      </div>
+    </div>
+
+    {/* SCHOLARSHIP ECOSYSTEM */}
+    <div className="impact-ecosystem">
+
+      <h3>Our Scholarship & Support Ecosystem</h3>
+
+      <div className="ecosystem-grid">
+
+        <div className="ecosystem-card fade-left">
+          <img src={student} alt="Government scholarships" />
+          <h4>Government Scholarships</h4>
+          <p>
+            VidyaSetu helps students discover and apply for central and
+            state government schemes such as merit-based, minority,
+            and need-based scholarships.
+          </p>
+        </div>
+
+        <div className="ecosystem-card fade-up">
+          <img src={parent} alt="NGO education support" />
+          <h4>NGO & Trust Support</h4>
+          <p>
+            We collaborate with education-focused NGOs and charitable
+            trusts to provide tuition fees, books, uniforms, and
+            mentorship support.
+          </p>
+        </div>
+
+        <div className="ecosystem-card fade-up">
+          <img src={rularstu} alt="CSR education initiatives" />
+          <h4>CSR & Corporate Initiatives</h4>
+          <p>
+            Corporate Social Responsibility (CSR) partners support
+            students through structured education programs, digital
+            learning tools, and long-term sponsorships.
+          </p>
+        </div>
+
+        <div className="ecosystem-card fade-right">
+          <img src={child1} alt="Individual donors" />
+          <h4>Individual Donors</h4>
+          <p>
+            Compassionate individuals directly support verified students,
+            ensuring transparency, accountability, and real educational
+            outcomes.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    {/* MAP IMPACT */}
+    <div className="impact-map fade-up">
+      <img src={indiaMap} alt="India education impact map" />
+      <div className="map-caption">
+        Supporting students from rural villages to urban cities across India
+      </div>
+    </div>
+
+  </section>
+)}
+
+
+     {/* ================= STUDENTS (UPDATED) ================= */}
 {activeSection === "students" && (
-  <section className="student-wrapper fade-up">
+  <section className="students-section fade-up">
 
     {/* Floating background shapes */}
     <span className="shape dot"></span>
     <span className="shape dot small"></span>
     <span className="shape triangle"></span>
 
-    <div className="student-container">
+    {/* MAIN CONTENT */}
+    <div className="students-wrapper">
 
       {/* LEFT CONTENT */}
-      <div className="student-text fade-left">
-        <h2>For Students</h2>
-        <p className="student-sub">
-          Because your education should never stop due to financial barriers.
+      <div className="students-content fade-left">
+        <h2>
+          For <span>Students</span>
+        </h2>
+
+        <p className="students-tagline">
+          Because financial barriers should never decide your future.
         </p>
 
-        <h3>Your Dreams Matter</h3>
-        <p>
-          Education has the power to transform lives, families, and communities.
-          Yet many talented students are forced to pause their studies due to
-          financial challenges beyond their control.
+        <h3>Your Dreams Deserve a Fair Chance</h3>
+
+        <p className="students-desc">
+          Across India, millions of talented students struggle to continue
+          their education due to financial hardship. These challenges often
+          force dreams to pause — not because of lack of ability, but lack
+          of access.
         </p>
 
-        <p>
-          VidyaSetu connects deserving students with verified scholarships,
-          donors, and NGOs — ensuring transparent, secure, and meaningful
-          educational support.
+        <p className="students-desc">
+          <strong>Vidyasetu</strong> bridges this gap by connecting deserving
+          students with <strong>verified scholarships</strong>,
+          <strong> trusted NGOs</strong>, <strong>CSR initiatives</strong>,
+          and <strong>compassionate donors</strong>.
         </p>
 
-        {/* FEATURE LIST */}
-        <div className="student-features">
-          <div className="s-item">✔ Verified scholarships & financial aid</div>
-          <div className="s-item">✔ Simple and guided application process</div>
-          <div className="s-item">✔ Safe, transparent, and trusted platform</div>
-          <div className="s-item">✔ Support beyond just financial help</div>
-        </div>
+        <ul className="students-list">
+          <li>✔ Access to verified government & private scholarships</li>
+          <li>✔ NGO & trust-based education support</li>
+          <li>✔ Simple, guided & transparent application process</li>
+          <li>✔ Support for school, college & professional education</li>
+          <li>✔ Priority for rural & underrepresented students</li>
+        </ul>
 
         <button
-          className="student-btn"
+          className="students-btn"
           onClick={() => navigate("/login?role=student")}
         >
-          Start Your Journey
+          Explore Opportunities
         </button>
       </div>
 
       {/* RIGHT IMAGE */}
-      <div className="student-image fade-right">
-        <div className="image-card">
-          <img src={child1} alt="Students learning together" />
-        </div>
+      <div className="students-image fade-right">
+        <img src={child1} alt="Indian students learning together" />
       </div>
 
     </div>
 
-    {/* STUDENT STATS */}
-    <div className="student-stats fade-up">
-      <div>
-        <h4>100%</h4>
-        <p>Verified Support</p>
+    {/* HOW IT WORKS */}
+    <div className="students-steps fade-up">
+      <h3>How It Works</h3>
+
+      <div className="steps-grid">
+        <div className="step-card">
+          <span>1</span>
+          <h4>Create Profile</h4>
+          <p>Register and complete your student profile.</p>
+        </div>
+
+        <div className="step-card">
+          <span>2</span>
+          <h4>Apply Easily</h4>
+          <p>Submit documents with step-by-step guidance.</p>
+        </div>
+
+        <div className="step-card">
+          <span>3</span>
+          <h4>Get Verified</h4>
+          <p>Profiles are verified by trusted partners.</p>
+        </div>
+
+        <div className="step-card">
+          <span>4</span>
+          <h4>Receive Support</h4>
+          <p>Scholarships & NGO aid reach you directly.</p>
+        </div>
       </div>
-      <div>
-        <h4>Easy</h4>
-        <p>Application Process</p>
-      </div>
-      <div>
-        <h4>Trusted</h4>
-        <p>Scholarships & Donors</p>
+    </div>
+
+    {/* IMPACT STRIP */}
+    <div className="students-footer fade-up">
+      <h3>Beyond Money — We Support Your Journey</h3>
+      <p>
+        Vidyasetu is not just funding education. We help students stay
+        confident, motivated, and hopeful — knowing that someone believes
+        in their potential.
+      </p>
+
+      <div className="student-stats">
+        <div>
+          <h4>100%</h4>
+          <p>Verified Support</p>
+        </div>
+        <div>
+          <h4>Zero</h4>
+          <p>Middlemen</p>
+        </div>
+        <div>
+          <h4>Pan-India</h4>
+          <p>Reach</p>
+        </div>
       </div>
     </div>
 
   </section>
 )}
-  
+
       {/* DONORS */}
 {activeSection === "donors" && (
   <section
@@ -548,41 +682,42 @@ export default function LandingPage() {
 {activeSection === "apply" && (
   <section className="apply-wrapper fade-up">
 
-    {/* floating shapes */}
-    <span className="apply-dot"></span>
-    <span className="apply-triangle"></span>
+    {/* Floating shapes */}
+    <span className="apply-shape dot"></span>
+    <span className="apply-shape triangle"></span>
 
-    <div className="apply-layout">
+    <div className="apply-container">
 
-      {/* LEFT SIDE */}
-      <div className="apply-left">
+      {/* LEFT CONTENT */}
+      <div className="apply-text fade-left">
         <h2>
-          Apply for <span>Educational<br />Support</span>
+          Apply for <span>Educational Support</span>
         </h2>
 
-        <p className="apply-desc">
+        <p className="apply-sub">
           VidyaSetu helps deserving students across India continue their
           education through verified scholarships and compassionate donors.
         </p>
 
-        <ul className="apply-list">
-          <li>✔ 100% Free & Secure Application</li>
-          <li>✔ Verified Scholarships & Donors</li>
-          <li>✔ Open for School, College & Higher Education</li>
-          <li>✔ Support for Rural & Low-Income Students</li>
-        </ul>
+        {/* TRUST POINTS */}
+        <div className="apply-points">
+          <div>✔ 100% Free & Secure Application</div>
+          <div>✔ Verified Scholarships & Donors</div>
+          <div>✔ Open for School, College & Higher Education</div>
+          <div>✔ Support for Rural & Low-Income Students</div>
+        </div>
 
         {/* STEPS */}
         <div className="apply-steps">
-          <div className="apply-step">
+          <div className="step">
             <span>1</span>
             <p>Submit Application</p>
           </div>
-          <div className="apply-step">
+          <div className="step">
             <span>2</span>
             <p>Profile Verification</p>
           </div>
-          <div className="apply-step">
+          <div className="step">
             <span>3</span>
             <p>Get Education Support</p>
           </div>
@@ -592,14 +727,16 @@ export default function LandingPage() {
           Apply in 5 Minutes
         </button>
 
-        <small className="apply-note">
+        <p className="apply-note">
           * No application fees • Transparent process • Trusted platform
-        </small>
+        </p>
       </div>
 
       {/* RIGHT IMAGE */}
-      <div className="apply-right">
-        <img src={child1} alt="Students learning together" />
+      <div className="apply-image fade-right">
+        <div className="apply-img-card">
+          <img src={child1} alt="Student applying for scholarship" />
+        </div>
       </div>
 
     </div>
